@@ -1,0 +1,11 @@
+.month-container {
+    display:grid;
+    grid-template-columns: repeat(7,1fr);
+    min-width:70vw;
+}
+.day {
+    display:flex;
+    flex-direction: column;
+    max-width: 10vw;
+    
+}

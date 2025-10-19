@@ -1,0 +1,18 @@
+.day-container {
+    display:flex;
+    flex-direction: column;
+    min-height:6vh;
+    max-width:10vw;
+    border:2px solid red;
+}
+.date-head {
+    display:flex;
+}
+.date-content {
+    display:flex;
+    flex-direction: column;
+}
+.taskButton {
+    font-size: 2vh;
+    text-align: center;
+}
